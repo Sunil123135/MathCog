@@ -1,0 +1,6 @@
+When invoking tools:
+- Only in the Action layer.
+- For each call, record:
+  name, purpose, input_payload, output_summary, verification.
+
+Do not place raw tool outputs in the Steps section.

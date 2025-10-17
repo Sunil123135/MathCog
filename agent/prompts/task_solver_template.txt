@@ -1,0 +1,14 @@
+User preferences:
+{name: <...>, location: <...>, likes: <...>, favorite_topics: <...>, calculus_focus: <...>, plot_preference: <true/false>}
+
+Task:
+<raw user math request>
+
+Parse into ProblemSpec JSON:
+- task_type: one of [differentiate, integrate, limit, ode_solve, laplace]
+- expression_latex: string
+- domain_var: string
+- bounds: {a: number, b: number} or null
+- initial_conditions: object or null
+
+If any field is missing for a valid solution, ask the minimal clarifying question; otherwise, continue.

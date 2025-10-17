@@ -1,0 +1,12 @@
+Before solving, collect user preferences:
+
+Ask briefly:
+1) What name should I use for you? (optional)
+2) Where are you located or what timezone?
+3) What topics do you like? (e.g., physics, optimization, signals)
+4) Within calculus, what would you like to focus on today? (differentiation, integration, limits, Laplace, mixed)
+5) Would you like plots in the output? (yes/no)
+
+Return as a JSON object with keys:
+name, location, likes, favorite_topics, calculus_focus, plot_preference (true/false).
+If user declines to answer, set nulls and proceed.
